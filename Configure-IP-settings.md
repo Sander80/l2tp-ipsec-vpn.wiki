@@ -1,4 +1,5 @@
 **Configure DNS**
+
 DNS is an Internet service that translates domain names into IP addresses. On the Internet, whenever you use a domain name a DNS service needs to translate the name into the corresponding IP address. For example, the domain name www.wikipedia.org might translate to 208.80.152.2.
 
 If you want to obtain DNS server addresses from a DHCP server, tick the Obtain DNS server address automatically check box.
@@ -6,6 +7,7 @@ If you want to manually configure DNS server addresses, untick the Obtain DNS se
 In case you leave everything empty (Obtain DNS server address automatically check box unchecked, no preferred and alternate DNS and no search domains) the DNS settings for your physical network interface are used (/etc/resolv.conf will not be changed). This is useful for users who are managing their /etc/resolv.conf by some other means, like with dnsmasq for example.
 
 **Configure routes**
+
 In general terms, routing is the process of forwarding packets between connected networks. For TCP/IP-based networks, routing is part of Internet Protocol (IP) and is used in combination with other network protocol services to provide forwarding capabilities between hosts that are located on separate network segments within a larger TCP/IP-based network.
 
 Based on the Use default gateway on remote network setting, one of the following occurs when the VPN connection is active:
