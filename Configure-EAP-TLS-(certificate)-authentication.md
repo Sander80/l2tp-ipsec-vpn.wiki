@@ -1,4 +1,4 @@
-ick the Use Extensible Authentication Protocol (EAP) radio button and click the Properties ... button. The following dialog appears:
+Tick the Use Extensible Authentication Protocol (EAP) radio button and click the Properties ... button. The following dialog appears:
 
 EAP-TLS-Settings.png       &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
 
