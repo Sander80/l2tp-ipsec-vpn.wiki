@@ -16,4 +16,6 @@ ConnectNo.png ????????????
 
 Right click the system tray icon and select Edit Connections .... If you are asked to authenticate as system administrator enter the system administrator password.
 
+Left click on the "VPN" system tray icon and click on a connection name to connect. A balloon message will pop up showing that the connection is being established. After the connection is established, you will see another balloon message notification. If error is encountered, you will also be notified. If you click in the balloon message or select Connection Information in the menu, a dialog appears that shows detailed log entries.
+
 Note: this wiki is based on [original instructions](http://wiki.l2tpipsecvpn.tuxfamily.org/wiki/index.php?title=Main_Page) by Werner Jaeger
