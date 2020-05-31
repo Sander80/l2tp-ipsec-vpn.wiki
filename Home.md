@@ -10,3 +10,5 @@ To get the tool working you need
 - sudo make install
 - also get a version of ppp (point to point protocol) that supports eap-tls. 
 Currently it is available in the repository of [jjkeijser](https://github.com/jjkeijser/ppp), but we hope to get it into the [main ppp repository](https://github.com/paulusmack/ppp).
+
+Note: this wiki is based on [original instructions](http://wiki.l2tpipsecvpn.tuxfamily.org/wiki/index.php?title=Main_Page) by Werner Jaeger
