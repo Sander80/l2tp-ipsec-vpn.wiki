@@ -11,4 +11,9 @@ To get the tool working you need
 - also get a version of ppp (point to point protocol) that supports eap-tls. 
 Currently it is available in the repository of [jjkeijser](https://github.com/jjkeijser/ppp), but we hope to get it into the [main ppp repository](https://github.com/paulusmack/ppp).
 
+As a result you should see a small icon on your system tray.
+ConnectNo.png ????????????
+
+Right click the system tray icon and select Edit Connections .... If you are asked to authenticate as system administrator enter the system administrator password.
+
 Note: this wiki is based on [original instructions](http://wiki.l2tpipsecvpn.tuxfamily.org/wiki/index.php?title=Main_Page) by Werner Jaeger
